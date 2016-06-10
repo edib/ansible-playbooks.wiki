@@ -1,9 +1,11 @@
 # explanations for playbooks
 ## vsphere_guest states
+```
 state: present/powered_on/powered_off/absent
-
+```
 ## vars_prompt: (Any value can be prompted like below.)
-  vars_prompt:
+```
+vars_prompt:
     - name: "vcenter_hostname"
       prompt: "Enter vcenter hostname"
       private: no
@@ -13,7 +15,8 @@ state: present/powered_on/powered_off/absent
       private: no
     - name: "vcenter_pass"
       prompt: "Enter vcenter password"
-      private: yes
+      private: yes 
+```
 #
 
 
