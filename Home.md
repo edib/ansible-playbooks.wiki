@@ -3,7 +3,8 @@
 ```
 state: present/powered_on/powered_off/absent
 ```
-## vars_prompt: (Any value can be prompted like below.)
+## vars_prompt: 
+(Any value can be prompted like below.)
 ```
 vars_prompt:
     - name: "vcenter_hostname"
